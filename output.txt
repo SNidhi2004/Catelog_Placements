@@ -1,2 +1,2 @@
-Secret 1: null
-Secret 2: null
+Reconstructed secret(Main Test Case):79836264049851
+Reconstructed secret(Test case1):3
